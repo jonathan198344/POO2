@@ -31,7 +31,7 @@ public class Rhombus : Square
     }
 
 
-    
+
 
     public override double GetArea() => (D1 * D2) / 2;
     public override double GetPerimeter() => base.GetPerimeter();
